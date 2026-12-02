@@ -1,4 +1,4 @@
-<?php
+GiF8274<?php
 @set_time_limit(0);
 @clearstatcache();
 @ini_set('error_log', NULL);
